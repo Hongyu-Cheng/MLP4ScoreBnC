@@ -1,0 +1,8 @@
+matplotlib==3.10.7
+numpy==2.3.4
+ortools==9.14.6206
+pyscipopt==5.4.1
+scipy==1.16.2
+sympy==1.14.0
+torch==2.9.0+cu126
+tqdm==4.67.1
